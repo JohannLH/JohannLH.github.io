@@ -39,6 +39,7 @@
     <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
     <symbol id="i-award" viewBox="0 0 24 24"><path d="m15.48 12.89 1.51 8.53a.5.5 0 0 1-.81.47l-3.58-2.69a1 1 0 0 0-1.2 0l-3.59 2.69a.5.5 0 0 1-.81-.47l1.51-8.53"/><circle cx="12" cy="8" r="6"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
   </svg>
 
   <a class="skip-link" href="#contenido"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
@@ -48,7 +49,7 @@
       <a class="brand" href="#top">Johann Lee Hsu</a>
       <nav class="site-nav" data-i18n-attrs="aria-label" aria-label="Secciones" data-es-aria-label="Secciones" data-en-aria-label="Sections">
         <ul class="nav-list">
-          <li><a href="#proyecto" data-nav><span lang="es">Proyectos</span><span lang="en">Projects</span></a></li>
+          <li><a href="#proyectos" data-nav><span lang="es">Proyectos</span><span lang="en">Projects</span></a></li>
           <li><a href="#perfil" data-nav><span lang="es">Perfil</span><span lang="en">About</span></a></li>
           <li><a href="#experiencia" data-nav><span lang="es">Experiencia</span><span lang="en">Experience</span></a></li>
           <li><a href="#habilidades" data-nav><span lang="es">Habilidades</span><span lang="en">Skills</span></a></li>
@@ -107,214 +108,41 @@
       </div>
     </section>
 
-    <!-- Project -->
-    <section class="section project" id="proyecto" aria-labelledby="proyecto-title">
+    <!-- Projects: short cards here, each project has its own page under proyectos/ -->
+    <section class="section projects-preview no-print" id="proyectos" aria-labelledby="proyectos-title">
       <div class="container">
-        <div class="project-head">
-          <div class="title-row">
-            <h2 id="proyecto-title" class="project-title">HTL vision</h2>
-            <span class="status"><span class="dot" aria-hidden="true"></span><span lang="es">En línea</span><span lang="en">Live</span></span>
-          </div>
-          <p class="project-lead" lang="es">Catálogo en línea para una tienda de equipos de seguridad en Santo Domingo.</p>
-          <p class="project-lead" lang="en">Online catalog for a security equipment store in Santo Domingo.</p>
-          <ul class="project-meta">
-            <li>
-              <a class="meta-link" href="https://htlvisionrd.com" target="_blank" rel="noopener">htlvisionrd.com<svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-            </li>
-            <li><span lang="es">En línea desde noviembre de 2026</span><span lang="en">Live since November 2026</span></li>
-            <li><span lang="es">Código privado: proyecto para un cliente</span><span lang="en">Private code: client project</span></li>
-          </ul>
+        <div class="section-head">
+          <h2 id="proyectos-title" class="section-title"><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+          <a class="inline-link" href="proyectos/" data-keep-lang><span lang="es">Ver todos</span><span lang="en">See all</span></a>
         </div>
-
-        <figure class="browser-figure">
-          <a class="browser" href="https://htlvisionrd.com" target="_blank" rel="noopener">
-          <span class="sr-only"><span lang="es">Abrir htlvisionrd.com en una pestaña nueva.</span><span lang="en">Open htlvisionrd.com in a new tab.</span></span>
-          <span class="browser-bar" aria-hidden="true">
-            <span class="browser-dots"><i></i><i></i><i></i></span>
-            <span class="browser-url"><svg class="icon icon-xs"><use href="#i-lock"/></svg>htlvisionrd.com</span>
-          </span>
-          <img src="assets/img/htl/desktop-home.webp" width="2160" height="1350" decoding="async"
-               alt="Página de inicio de htlvisionrd.com en una computadora: categorías de productos y foto de la tienda."
-               data-i18n-attrs="alt"
-               data-es-alt="Página de inicio de htlvisionrd.com en una computadora: categorías de productos y foto de la tienda."
-               data-en-alt="The htlvisionrd.com home page on a computer: product categories and a photo of the store.">
-          </a>
-        </figure>
-
-        <div class="project-body">
-          <div class="project-story">
-            <p lang="es">La tienda distribuye la marca DMTech: cámaras, control de acceso, motores de portón y cableado, al por mayor y al detalle. Su lista de productos estaba en PDF y Excel, y cada venta empieza con una conversación por WhatsApp.</p>
-            <p lang="en">The store distributes the DMTech brand: cameras, access control, gate motors and cabling, wholesale and retail. Its product list lived in PDF and Excel files, and every sale starts with a WhatsApp conversation.</p>
-            <p lang="es">Hice un catálogo pensado para el celular: el cliente encuentra el producto, arma una lista de consulta y la envía por WhatsApp con el mensaje ya escrito. Por decisión de la tienda no se muestran precios, y el equipo actualiza los productos por su cuenta desde un panel en chino y español.</p>
-            <p lang="en">I built a catalog designed for phones: customers find a product, build an inquiry list and send it over WhatsApp with the message already written. At the store's request no prices are shown, and the staff update products on their own from an admin panel in Chinese and Spanish.</p>
-          </div>
-
-          <div class="flow">
-            <h3 class="flow-title"><span lang="es">Así pide precio un cliente</span><span lang="en">How a customer asks for a price</span></h3>
-            <ol class="flow-steps">
-              <li class="flow-step">
-                <figure class="phone">
-                  <img src="assets/img/htl/m-categoria.webp" width="780" height="1688" loading="lazy" decoding="async"
-                       alt="Página de la categoría Control de acceso en un celular, con productos y botones Agregar."
-                       data-i18n-attrs="alt"
-                       data-es-alt="Página de la categoría Control de acceso en un celular, con productos y botones Agregar."
-                       data-en-alt="The Access control category page on a phone, with products and Add buttons.">
-                </figure>
-                <p class="step-name"><span class="step-num" aria-hidden="true">1</span><span lang="es">Explora por categoría</span><span lang="en">Browse by category</span></p>
-                <p class="step-note"><span lang="es">Cada producto con foto, marca y modelo.</span><span lang="en">Each product with photo, brand and model.</span></p>
-              </li>
-              <li class="flow-step">
-                <figure class="phone">
-                  <img src="assets/img/htl/m-producto.webp" width="780" height="1688" loading="lazy" decoding="async"
-                       alt="Página de una cerradura inteligente en un celular, con los botones Agregar a la consulta y Preguntar por WhatsApp."
-                       data-i18n-attrs="alt"
-                       data-es-alt="Página de una cerradura inteligente en un celular, con los botones Agregar a la consulta y Preguntar por WhatsApp."
-                       data-en-alt="A smart lock product page on a phone, with the Add to inquiry and Ask on WhatsApp buttons.">
-                </figure>
-                <p class="step-name"><span class="step-num" aria-hidden="true">2</span><span lang="es">Agrega a la consulta</span><span lang="en">Add to the inquiry</span></p>
-                <p class="step-note"><span lang="es">Sin precios: se confirman por WhatsApp.</span><span lang="en">No prices: they're confirmed on WhatsApp.</span></p>
-              </li>
-              <li class="flow-step">
-                <figure class="phone">
-                  <img src="assets/img/htl/m-consulta.webp" width="780" height="1688" loading="lazy" decoding="async"
-                       alt="Lista de consulta con tres productos y el botón Consultar por WhatsApp."
-                       data-i18n-attrs="alt"
-                       data-es-alt="Lista de consulta con tres productos y el botón Consultar por WhatsApp."
-                       data-en-alt="An inquiry list with three products and the Ask on WhatsApp button.">
-                </figure>
-                <p class="step-name"><span class="step-num" aria-hidden="true">3</span><span lang="es">Envía la lista por WhatsApp</span><span lang="en">Send the list on WhatsApp</span></p>
-                <p class="step-note"><span lang="es">El mensaje sale escrito, con cada producto.</span><span lang="en">The message is pre-written, item by item.</span></p>
-              </li>
-            </ol>
-          </div>
-        </div>
-
-        <div class="facts">
-          <div class="fact-group">
-            <h3><span lang="es">Para los clientes</span><span lang="en">For customers</span></h3>
-            <ul class="check-list">
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Catálogo por líneas de producto, diseñado primero para el celular.</span><span lang="en">A catalog organized by product line, designed phone-first.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Búsqueda por nombre, modelo o marca que ignora mayúsculas y acentos.</span><span lang="en">Search by name, model or brand that ignores case and accents.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Filtros por marca, agente y etiqueta (Nuevo, Oferta, Liquidación).</span><span lang="en">Filters by brand, agent and tag (Nuevo, Oferta, Liquidación).</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Lista de consulta de hasta 20 productos, enviada por WhatsApp.</span><span lang="en">An inquiry list of up to 20 products, sent through WhatsApp.</span></li>
-            </ul>
-          </div>
-          <div class="fact-group">
-            <h3><span lang="es">Para la tienda</span><span lang="en">For the store</span></h3>
-            <ul class="check-list">
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Panel de administración en chino y español.</span><span lang="en">An admin panel in Chinese and Spanish.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Productos, categorías, orden y etiquetas, sin ayuda técnica.</span><span lang="en">Products, categories, ordering and tags, with no technical help.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Fotos comprimidas en el navegador antes de subirlas.</span><span lang="en">Photos compressed in the browser before upload.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Carga masiva desde Excel, con vista previa.</span><span lang="en">Bulk import from Excel, with a preview.</span></li>
-            </ul>
-          </div>
-          <div class="fact-group">
-            <h3><span lang="es">Infraestructura y operación</span><span lang="en">Infrastructure and operations</span></h3>
-            <ul class="check-list">
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Cloudflare Workers, D1 (SQL) y R2, dentro del plan gratuito.</span><span lang="en">Cloudflare Workers, D1 (SQL) and R2, within the free plan.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Dominio propio; panel protegido con Cloudflare Access (código de un solo uso).</span><span lang="en">Custom domain; admin panel behind Cloudflare Access (one-time codes).</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Límite de solicitudes y cabeceras de seguridad.</span><span lang="en">Rate limiting and security headers.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Respaldos semanales y un simulacro de restauración antes del lanzamiento.</span><span lang="en">Weekly backups and a restore drill before launch.</span></li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="stack">
-          <h3 class="stack-title"><span lang="es">Tecnologías</span><span lang="en">Technology</span></h3>
-          <ul class="chips">
-            <li>React</li><li>Vite</li><li>TypeScript</li><li>Tailwind CSS</li><li>Hono</li><li>zod</li>
-            <li>Cloudflare Workers</li><li>D1</li><li>R2</li><li>Cloudflare Access</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Project: the shop's internal system (screenshots use made-up sample data) -->
-    <section class="section no-print" id="taller" aria-labelledby="taller-title" data-nav-for="proyecto">
-      <div class="container">
-        <div class="project-head">
-          <div class="title-row">
-            <h2 id="taller-title" class="project-title">Taller Nang Yang</h2>
-            <span class="status"><span class="dot" aria-hidden="true"></span><span lang="es">En uso</span><span lang="en">In use</span></span>
-          </div>
-          <p class="project-lead" lang="es">Sistema web para gestionar un taller de desabolladura y pintura.</p>
-          <p class="project-lead" lang="en">A web system to run an auto body and paint shop.</p>
-          <ul class="project-meta">
-            <li><span lang="es">Uso interno: el sistema no es público</span><span lang="en">Internal use: the system isn't public</span></li>
-            <li><span lang="es">Iniciado en agosto de 2026</span><span lang="en">Started in August 2026</span></li>
-            <li><span lang="es">Código privado</span><span lang="en">Private code</span></li>
-          </ul>
-        </div>
-
-        <figure class="browser-figure">
-          <div class="browser">
-            <span class="browser-bar" aria-hidden="true">
-              <span class="browser-dots"><i></i><i></i><i></i></span>
-              <span class="browser-url"><svg class="icon icon-xs"><use href="#i-lock"/></svg><span lang="es">Sistema interno</span><span lang="en">Internal system</span></span>
-            </span>
-            <img src="assets/img/taller/desktop-cotizacion.webp" width="2160" height="1350" loading="lazy" decoding="async"
-                 alt="Cotización #1012 en una computadora, con datos de ejemplo: cliente, vehículo, piezas a reparar, subtotal e ITBIS."
-                 data-i18n-attrs="alt"
-                 data-es-alt="Cotización #1012 en una computadora, con datos de ejemplo: cliente, vehículo, piezas a reparar, subtotal e ITBIS."
-                 data-en-alt="Quote #1012 on a computer, with sample data: customer, vehicle, parts to repair, subtotal and ITBIS.">
-          </div>
-          <figcaption class="figure-note"><span lang="es">Capturas de una copia de prueba con datos inventados: clientes, placas, técnicos y montos son ficticios.</span><span lang="en">Screenshots from a test copy with made-up data: customers, plates, technicians and amounts are fictional.</span></figcaption>
-        </figure>
-
-        <div class="project-body">
-          <div class="project-story">
-            <p lang="es">Un sistema en español y chino que sigue cada carro de principio a fin: cotización, orden de trabajo y factura.</p>
-            <p lang="en">A system in Spanish and Chinese that follows each car from start to finish: quote, work order and invoice.</p>
-          </div>
-
-          <div class="flow">
-            <h3 class="flow-title"><span lang="es">Así avanza un carro en el taller</span><span lang="en">How a car moves through the shop</span></h3>
-            <ol class="flow-steps">
-              <li class="flow-step">
-                <figure class="phone">
-                  <img src="assets/img/taller/m-cotizaciones.webp" width="780" height="1688" loading="lazy" decoding="async"
-                       alt="Lista de cotizaciones en un celular, cada una con cliente, placa, aseguradora, estado y total (datos de ejemplo)."
-                       data-i18n-attrs="alt"
-                       data-es-alt="Lista de cotizaciones en un celular, cada una con cliente, placa, aseguradora, estado y total (datos de ejemplo)."
-                       data-en-alt="The quotes list on a phone, each with customer, plate, insurer, status and total (sample data).">
-                </figure>
-                <p class="step-name"><span class="step-num" aria-hidden="true">1</span><span lang="es">Cotiza</span><span lang="en">Quote</span></p>
-                <p class="step-note"><span lang="es">Cada caso con su aseguradora, estado y total.</span><span lang="en">Each case with its insurer, status and total.</span></p>
-              </li>
-              <li class="flow-step">
-                <figure class="phone">
-                  <img src="assets/img/taller/m-orden.webp" width="780" height="1688" loading="lazy" decoding="async"
-                       alt="Orden de trabajo #1010 en un celular, con el desabollador y el pintor asignados (datos de ejemplo)."
-                       data-i18n-attrs="alt"
-                       data-es-alt="Orden de trabajo #1010 en un celular, con el desabollador y el pintor asignados (datos de ejemplo)."
-                       data-en-alt="Work order #1010 on a phone, with the body and paint technicians assigned (sample data).">
-                </figure>
-                <p class="step-name"><span class="step-num" aria-hidden="true">2</span><span lang="es">Asigna el trabajo</span><span lang="en">Assign the work</span></p>
-                <p class="step-note"><span lang="es">Desabollador, pintor y brillador en cada orden.</span><span lang="en">Body, paint and polish technicians on each order.</span></p>
-              </li>
-              <li class="flow-step">
-                <figure class="phone">
-                  <img src="assets/img/taller/m-avance.webp" width="780" height="1688" loading="lazy" decoding="async"
-                       alt="Órdenes de trabajo en un celular, cada carro con su etapa: En proceso, Armando, En relleno, Pintado, Listo y Completada."
-                       data-i18n-attrs="alt"
-                       data-es-alt="Órdenes de trabajo en un celular, cada carro con su etapa: En proceso, Armando, En relleno, Pintado, Listo y Completada."
-                       data-en-alt="Work orders on a phone, each car with its stage: En proceso, Armando, En relleno, Pintado, Listo and Completada.">
-                </figure>
-                <p class="step-name"><span class="step-num" aria-hidden="true">3</span><span lang="es">Sigue el avance</span><span lang="en">Track progress</span></p>
-                <p class="step-note"><span lang="es">De «En proceso» a «Completada», etapa por etapa.</span><span lang="en">From “En proceso” to “Completada”, stage by stage.</span></p>
-              </li>
-            </ol>
-          </div>
-        </div>
-
-        <div class="stack">
-          <h3 class="stack-title"><span lang="es">Tecnologías</span><span lang="en">Technology</span></h3>
-          <ul class="chips">
-            <li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>zod</li>
-            <li>Prisma</li><li>PostgreSQL</li><li>Vercel</li><li>Resend</li>
-          </ul>
-        </div>
-        <p class="private-note"><span lang="es">Mis demás trabajos son privados y no se publican aquí.</span><span lang="en">The rest of my work is private, so it isn't published here.</span></p>
+        <ul class="project-cards">
+          <li>
+            <a class="project-card" href="proyectos/htl.html" data-keep-lang>
+              <span class="card-shot">
+                <img src="assets/img/htl/desktop-home.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="">
+              </span>
+              <span class="card-title-row">
+                <span class="card-title">HTL vision</span>
+                <span class="status"><span class="dot" aria-hidden="true"></span><span lang="es">En línea</span><span lang="en">Live</span></span>
+              </span>
+              <span class="card-lead"><span lang="es">Catálogo en línea para una tienda de equipos de seguridad.</span><span lang="en">Online catalog for a security equipment store.</span></span>
+              <span class="card-more"><span lang="es">Ver proyecto</span><span lang="en">See project</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a class="project-card" href="proyectos/taller.html" data-keep-lang>
+              <span class="card-shot">
+                <img src="assets/img/taller/desktop-cotizacion.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="">
+              </span>
+              <span class="card-title-row">
+                <span class="card-title">Taller Nang Yang</span>
+                <span class="status"><span class="dot" aria-hidden="true"></span><span lang="es">En uso</span><span lang="en">In use</span></span>
+              </span>
+              <span class="card-lead"><span lang="es">Sistema web para gestionar un taller de desabolladura y pintura.</span><span lang="en">A web system to run an auto body and paint shop.</span></span>
+              <span class="card-more"><span lang="es">Ver proyecto</span><span lang="en">See project</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -368,7 +196,7 @@
       <div class="container">
         <h2 id="experiencia-title" class="section-title"><span lang="es">Experiencia y formación</span><span lang="en">Experience and education</span></h2>
         <ol class="timeline">
-          <li class="entry no-print">
+          <li class="entry">
             <div class="entry-when">
               <span class="entry-date"><span lang="es">nov. 2026</span><span lang="en">Nov 2026</span></span>
               <span class="entry-kind"><span lang="es">Proyecto</span><span lang="en">Project</span></span>
@@ -376,7 +204,7 @@
             <div class="entry-what">
               <h3>HTL vision <span class="entry-org"><span lang="es">· Catálogo web para un cliente</span><span lang="en">· Web catalog for a client</span></span></h3>
               <p><span lang="es">Desarrollé y puse en línea el catálogo de una tienda de equipos de seguridad.</span><span lang="en">Built and launched the catalog of a security equipment store.</span>
-                <a class="inline-link" href="#proyecto"><span lang="es">Ver el proyecto</span><span lang="en">See the project</span></a></p>
+                <a class="inline-link" href="proyectos/htl.html" data-keep-lang><span lang="es">Ver el proyecto</span><span lang="en">See the project</span></a></p>
             </div>
           </li>
           <li class="entry">
@@ -387,7 +215,7 @@
             <div class="entry-what">
               <h3><span lang="es">Sistema del taller</span><span lang="en">Shop system</span> <span class="entry-org">· Taller Nang Yang</span></h3>
               <p><span lang="es">Desarrollé un sistema web para gestionar un taller.</span><span lang="en">Built a web system to run a repair shop.</span>
-                <a class="inline-link" href="#taller"><span lang="es">Ver el proyecto</span><span lang="en">See the project</span></a></p>
+                <a class="inline-link" href="proyectos/taller.html" data-keep-lang><span lang="es">Ver el proyecto</span><span lang="en">See the project</span></a></p>
             </div>
           </li>
           <li class="entry">

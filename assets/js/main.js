@@ -8,7 +8,43 @@
   /* ---------- Language ---------- */
 
   const STORE_KEY = "jlh-lang";
-  const META = {
+  const PAGE_META = {
+    proyectos: {
+      es: {
+        title: "Proyectos · Johann Lee Hsu",
+        description:
+          "Proyectos web de Johann Lee Hsu: el catálogo en línea de HTL vision y un sistema web para un taller de desabolladura y pintura.",
+      },
+      en: {
+        title: "Projects · Johann Lee Hsu",
+        description:
+          "Web projects by Johann Lee Hsu: the HTL vision online catalog and a web system for an auto body and paint shop.",
+      },
+    },
+    htl: {
+      es: {
+        title: "HTL vision · Johann Lee Hsu",
+        description:
+          "Catálogo en línea de HTL vision, una tienda de equipos de seguridad en Santo Domingo. Proyecto de Johann Lee Hsu.",
+      },
+      en: {
+        title: "HTL vision · Johann Lee Hsu",
+        description:
+          "The online catalog of HTL vision, a security equipment store in Santo Domingo. A project by Johann Lee Hsu.",
+      },
+    },
+    taller: {
+      es: {
+        title: "Taller Nang Yang · Johann Lee Hsu",
+        description: "Sistema web para gestionar un taller de desabolladura y pintura. Proyecto de Johann Lee Hsu.",
+      },
+      en: {
+        title: "Taller Nang Yang · Johann Lee Hsu",
+        description: "A web system to run an auto body and paint shop. A project by Johann Lee Hsu.",
+      },
+    },
+  };
+  const HOME_META = {
     es: {
       title: "Johann Lee Hsu · Redes, soporte de TI y desarrollo web",
       description:
@@ -20,6 +56,16 @@
         "Looking for a networking role: routing, switching and VLANs in Cisco Packet Tracer (CCNA syllabus). Systems engineering student at UNPHU, Santo Domingo; built the HTL vision web catalog.",
     },
   };
+  const META = PAGE_META[document.body.dataset.page] || HOME_META;
+
+  // Links to the other page carry ?lang=en, so the language holds even where it can't be stored.
+  function updatePageLinks(lang) {
+    document.querySelectorAll("a[data-keep-lang]").forEach((a) => {
+      if (!a.dataset.baseHref) a.dataset.baseHref = a.getAttribute("href");
+      const [path, hash] = a.dataset.baseHref.split("#");
+      a.setAttribute("href", (lang === "en" ? `${path}?lang=en` : path) + (hash ? `#${hash}` : ""));
+    });
+  }
 
   const metaDescription = document.querySelector('meta[name="description"]');
 
@@ -39,6 +85,7 @@
     document.title = META[lang].title;
     if (metaDescription) metaDescription.setAttribute("content", META[lang].description);
     applyAttributes(lang);
+    updatePageLinks(lang);
     document.querySelectorAll("[data-set-lang]").forEach((button) => {
       button.setAttribute("aria-pressed", String(button.dataset.setLang === lang));
     });
@@ -170,10 +217,12 @@
 
   /* ---------- Active section in the navigation ---------- */
 
-  const navLinks = Array.from(document.querySelectorAll("[data-nav]"));
+  // In-page links follow the scroll; a link marked aria-current="page" (the page you're on) stays lit.
+  const navLinks = Array.from(document.querySelectorAll('[data-nav][href^="#"]'));
+  const pageLink = document.querySelector('[data-nav][aria-current="page"]');
   const indicator = document.querySelector("[data-nav-indicator]");
   const nav = indicator ? indicator.parentElement : null;
-  let activeLink = null;
+  let activeLink = pageLink;
 
   function placeIndicator() {
     if (!indicator || !nav) return;
@@ -198,12 +247,9 @@
     placeIndicator();
   }
 
-  // A section with data-nav-for="id" lights up that id's link (the second project keeps "Proyectos" lit).
   const sections = navLinks
     .map((link) => document.querySelector(link.getAttribute("href")))
-    .concat(Array.from(document.querySelectorAll("[data-nav-for]")))
-    .filter(Boolean)
-    .sort((a, b) => (a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1));
+    .filter(Boolean);
 
   if ("IntersectionObserver" in window && sections.length) {
     const visible = new Map();
@@ -211,7 +257,7 @@
       (entries) => {
         entries.forEach((entry) => visible.set(entry.target.id, entry.isIntersecting));
         const current = sections.find((section) => visible.get(section.id));
-        setActive(current ? current.dataset.navFor || current.id : null);
+        setActive(current ? current.id : null);
       },
       { rootMargin: "-40% 0px -55% 0px" },
     );

@@ -201,7 +201,8 @@ html[data-lang="en"] body [lang="es"] { display: none !important; }
   transition: color 0.15s ease, background-color 0.15s ease;
 }
 .nav-list a:hover { color: var(--ink); background: var(--surface); }
-.nav-list a[aria-current="true"] { color: var(--ink); }
+.nav-list a[aria-current="true"],
+.nav-list a[aria-current="page"] { color: var(--ink); }
 
 .nav-indicator {
   position: absolute;
@@ -385,7 +386,8 @@ h1 {
 
 .section { padding-block: var(--section-y); }
 .section > .container { position: relative; }
-.section + .section > .container::before {
+.section + .section > .container::before,
+.page-head + .section > .container::before {
   content: "";
   position: absolute;
   top: calc(-1 * var(--section-y));
@@ -436,6 +438,121 @@ h1 {
   font-weight: 500;
   line-height: 1.4;
 }
+
+/* ---------- Projects preview (home) ---------- */
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+.section-head .section-title { margin-bottom: 0; }
+.section-head .inline-link { white-space: nowrap; }
+
+.project-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+}
+
+.project-card { display: flex; flex-direction: column; color: inherit; }
+.project-card:focus-visible { outline-offset: 6px; border-radius: var(--radius-lg); }
+.card-shot {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out), border-color 0.2s ease;
+}
+.card-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.card-title-row {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+.card-title { font-size: 1.375rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; }
+.card-lead { margin-top: 6px; color: var(--ink-2); max-width: 46ch; text-wrap: pretty; }
+.card-more {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  font-weight: 600;
+  transition: color 0.15s ease;
+}
+.card-more .icon { transition: transform 0.2s var(--ease-out); }
+
+@media (hover: hover) {
+  .project-card:hover .card-shot {
+    transform: translateY(-3px);
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow-lg);
+  }
+  .project-card:hover .card-more { color: var(--accent-strong); }
+  .project-card:hover .card-more .icon { transform: translateX(3px); }
+}
+
+@media (min-width: 768px) {
+  .project-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+}
+
+/* ---------- Projects page intro ---------- */
+
+.page-head { padding-block: clamp(32px, 6vw, 72px) clamp(56px, 7vw, 88px); }
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+  color: var(--ink-3);
+  font-size: 0.9375rem;
+  font-weight: 550;
+  transition: color 0.15s ease;
+}
+.back-link:hover { color: var(--ink); }
+.page-intro {
+  margin-top: 16px;
+  max-width: 46ch;
+  font-size: clamp(1.15rem, 1rem + 0.55vw, 1.45rem);
+  line-height: 1.45;
+  color: var(--ink-2);
+  text-wrap: balance;
+}
+.project-list { padding-bottom: var(--section-y); }
+.project-list .private-note { margin-top: clamp(40px, 5vw, 56px); }
+
+/* ---------- One project's page ---------- */
+
+.project .back-link { margin-bottom: clamp(20px, 3vw, 32px); }
+
+.next-link { display: inline-flex; flex-direction: column; gap: 6px; color: inherit; }
+.next-label { font-size: 0.9375rem; font-weight: 550; color: var(--ink-3); }
+.next-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.25rem);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  transition: color 0.15s ease;
+}
+.next-title .icon { width: 0.8em; height: 0.8em; color: var(--accent); transition: transform 0.2s var(--ease-out); }
+@media (hover: hover) {
+  .next-link:hover .next-title { color: var(--accent-strong); }
+  .next-link:hover .next-title .icon { transform: translateX(4px); }
+}
+
+.contact-short { padding-top: clamp(64px, 8vw, 104px); }
+.contact-short .footer { margin-top: clamp(56px, 7vw, 88px); }
 
 /* ---------- Project ---------- */
 
@@ -951,8 +1068,8 @@ a.contact-value:hover { color: var(--dark-accent); }
 
   .site-header, .skip-link, .lang-switch, .hero-actions, .browser-figure, .flow,
   .contact-actions, .copy-btn, .footer, .private-note, .status { display: none !important; }
-  /* The CV stays at two pages: the shop system prints as its timeline entry, and HTL vision
-     prints as its project section, so its timeline entry would only repeat it. */
+  /* The home page prints as a two-page CV: the project cards stay on screen, and both
+     projects print as their timeline entries. */
   .no-print { display: none !important; }
 
   .section, .hero, .contact { padding: 0 !important; background: none !important; color: var(--ink) !important; }
