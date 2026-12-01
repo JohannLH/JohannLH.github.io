@@ -504,7 +504,7 @@ h1 {
   box-shadow: var(--shadow-lg);
   transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out), border-color 0.2s ease;
 }
-.browser:hover {
+a.browser:hover {
   transform: translateY(-3px);
   border-color: var(--line-strong);
   box-shadow: 0 2px 4px rgba(11, 19, 36, 0.05), 0 40px 72px -32px rgba(11, 19, 36, 0.42);
@@ -537,6 +537,13 @@ h1 {
   line-height: 1.5;
 }
 .browser img { width: 100%; }
+.figure-note {
+  margin-top: 14px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-3);
+  text-wrap: pretty;
+}
 
 .project-body {
   margin-top: clamp(40px, 6vw, 72px);
@@ -944,6 +951,9 @@ a.contact-value:hover { color: var(--dark-accent); }
 
   .site-header, .skip-link, .lang-switch, .hero-actions, .browser-figure, .flow,
   .contact-actions, .copy-btn, .footer, .private-note, .status { display: none !important; }
+  /* The CV stays at two pages: the shop system prints as its timeline entry, and HTL vision
+     prints as its project section, so its timeline entry would only repeat it. */
+  .no-print { display: none !important; }
 
   .section, .hero, .contact { padding: 0 !important; background: none !important; color: var(--ink) !important; }
   .section + .section > .container::before { display: none; }

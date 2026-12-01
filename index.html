@@ -48,7 +48,7 @@
       <a class="brand" href="#top">Johann Lee Hsu</a>
       <nav class="site-nav" data-i18n-attrs="aria-label" aria-label="Secciones" data-es-aria-label="Secciones" data-en-aria-label="Sections">
         <ul class="nav-list">
-          <li><a href="#proyecto" data-nav><span lang="es">Proyecto</span><span lang="en">Project</span></a></li>
+          <li><a href="#proyecto" data-nav><span lang="es">Proyectos</span><span lang="en">Projects</span></a></li>
           <li><a href="#perfil" data-nav><span lang="es">Perfil</span><span lang="en">About</span></a></li>
           <li><a href="#experiencia" data-nav><span lang="es">Experiencia</span><span lang="en">Experience</span></a></li>
           <li><a href="#habilidades" data-nav><span lang="es">Habilidades</span><span lang="en">Skills</span></a></li>
@@ -226,7 +226,127 @@
             <li>Cloudflare Workers</li><li>D1</li><li>R2</li><li>Cloudflare Access</li>
           </ul>
         </div>
-        <p class="private-note"><span lang="es">Mis otros trabajos son sistemas internos o privados, y no se publican aquí.</span><span lang="en">My other work is internal or private, so it isn't published here.</span></p>
+      </div>
+    </section>
+
+    <!-- Project: the shop's internal system (screenshots use made-up sample data) -->
+    <section class="section no-print" id="taller" aria-labelledby="taller-title" data-nav-for="proyecto">
+      <div class="container">
+        <div class="project-head">
+          <div class="title-row">
+            <h2 id="taller-title" class="project-title">Taller Nang Yang</h2>
+            <span class="status"><span class="dot" aria-hidden="true"></span><span lang="es">En uso</span><span lang="en">In use</span></span>
+          </div>
+          <p class="project-lead" lang="es">Sistema interno para el taller de desabolladura y pintura de mi familia.</p>
+          <p class="project-lead" lang="en">Internal system for my family's auto body and paint shop.</p>
+          <ul class="project-meta">
+            <li><span lang="es">Uso interno: el sistema no es público</span><span lang="en">Internal use: the system isn't public</span></li>
+            <li><span lang="es">Iniciado en agosto de 2026</span><span lang="en">Started in August 2026</span></li>
+            <li><span lang="es">Código privado</span><span lang="en">Private code</span></li>
+          </ul>
+        </div>
+
+        <figure class="browser-figure">
+          <div class="browser">
+            <span class="browser-bar" aria-hidden="true">
+              <span class="browser-dots"><i></i><i></i><i></i></span>
+              <span class="browser-url"><svg class="icon icon-xs"><use href="#i-lock"/></svg><span lang="es">Sistema interno</span><span lang="en">Internal system</span></span>
+            </span>
+            <img src="assets/img/taller/desktop-cotizacion.webp" width="2160" height="1350" loading="lazy" decoding="async"
+                 alt="Cotización #1012 en una computadora, con datos de ejemplo: cliente, vehículo, piezas a reparar, subtotal e ITBIS."
+                 data-i18n-attrs="alt"
+                 data-es-alt="Cotización #1012 en una computadora, con datos de ejemplo: cliente, vehículo, piezas a reparar, subtotal e ITBIS."
+                 data-en-alt="Quote #1012 on a computer, with sample data: customer, vehicle, parts to repair, subtotal and ITBIS.">
+          </div>
+          <figcaption class="figure-note"><span lang="es">Capturas de una copia de prueba con datos inventados: clientes, placas, técnicos y montos son ficticios.</span><span lang="en">Screenshots from a test copy with made-up data: customers, plates, technicians and amounts are fictional.</span></figcaption>
+        </figure>
+
+        <div class="project-body">
+          <div class="project-story">
+            <p lang="es">El taller repara carros, muchos por reclamaciones de seguros. Las cotizaciones, el reparto del trabajo y el pago de los técnicos se llevaban en hojas de Excel y órdenes en papel, y encontrar un caso viejo tomaba tiempo.</p>
+            <p lang="en">The shop repairs cars, many of them insurance claims. Quotes, job assignments and technician pay lived in Excel sheets and paper work orders, and finding an old case took time.</p>
+            <p lang="es">Hice un sistema web, en español y chino, que sigue cada carro de principio a fin: la cotización con ITBIS, la orden de trabajo con su desabollador, pintor y brillador, la factura con NCF y el pago a destajo de cada técnico. Solo entra el personal que aprueba el administrador.</p>
+            <p lang="en">I built a web system, in Spanish and Chinese, that follows each car from start to finish: the quote with ITBIS, the work order with its body, paint and polish technicians, the invoice with an NCF, and each technician's piece-rate pay. Only staff the administrator approves can get in.</p>
+          </div>
+
+          <div class="flow">
+            <h3 class="flow-title"><span lang="es">Así avanza un carro en el taller</span><span lang="en">How a car moves through the shop</span></h3>
+            <ol class="flow-steps">
+              <li class="flow-step">
+                <figure class="phone">
+                  <img src="assets/img/taller/m-cotizaciones.webp" width="780" height="1688" loading="lazy" decoding="async"
+                       alt="Lista de cotizaciones en un celular, cada una con cliente, placa, aseguradora, estado y total (datos de ejemplo)."
+                       data-i18n-attrs="alt"
+                       data-es-alt="Lista de cotizaciones en un celular, cada una con cliente, placa, aseguradora, estado y total (datos de ejemplo)."
+                       data-en-alt="The quotes list on a phone, each with customer, plate, insurer, status and total (sample data).">
+                </figure>
+                <p class="step-name"><span class="step-num" aria-hidden="true">1</span><span lang="es">Cotiza</span><span lang="en">Quote</span></p>
+                <p class="step-note"><span lang="es">Cada caso con su aseguradora, estado y total.</span><span lang="en">Each case with its insurer, status and total.</span></p>
+              </li>
+              <li class="flow-step">
+                <figure class="phone">
+                  <img src="assets/img/taller/m-orden.webp" width="780" height="1688" loading="lazy" decoding="async"
+                       alt="Orden de trabajo #1010 en un celular, con el desabollador y el pintor asignados (datos de ejemplo)."
+                       data-i18n-attrs="alt"
+                       data-es-alt="Orden de trabajo #1010 en un celular, con el desabollador y el pintor asignados (datos de ejemplo)."
+                       data-en-alt="Work order #1010 on a phone, with the body and paint technicians assigned (sample data).">
+                </figure>
+                <p class="step-name"><span class="step-num" aria-hidden="true">2</span><span lang="es">Asigna el trabajo</span><span lang="en">Assign the work</span></p>
+                <p class="step-note"><span lang="es">Desabollador, pintor y brillador en cada orden.</span><span lang="en">Body, paint and polish technicians on each order.</span></p>
+              </li>
+              <li class="flow-step">
+                <figure class="phone">
+                  <img src="assets/img/taller/m-avance.webp" width="780" height="1688" loading="lazy" decoding="async"
+                       alt="Órdenes de trabajo en un celular, cada carro con su etapa: En proceso, Armando, En relleno, Pintado, Listo y Completada."
+                       data-i18n-attrs="alt"
+                       data-es-alt="Órdenes de trabajo en un celular, cada carro con su etapa: En proceso, Armando, En relleno, Pintado, Listo y Completada."
+                       data-en-alt="Work orders on a phone, each car with its stage: En proceso, Armando, En relleno, Pintado, Listo and Completada.">
+                </figure>
+                <p class="step-name"><span class="step-num" aria-hidden="true">3</span><span lang="es">Sigue el avance</span><span lang="en">Track progress</span></p>
+                <p class="step-note"><span lang="es">De «En proceso» a «Completada», etapa por etapa.</span><span lang="en">From “En proceso” to “Completada”, stage by stage.</span></p>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="facts">
+          <div class="fact-group">
+            <h3><span lang="es">En el taller</span><span lang="en">In the shop</span></h3>
+            <ul class="check-list">
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Cotizaciones con ITBIS de 18 %, impresión y exportación a CSV.</span><span lang="en">Quotes with 18% ITBIS, printing and CSV export.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Órdenes de trabajo imprimibles, con seis etapas de avance.</span><span lang="en">Printable work orders with six progress stages.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Facturas con NCF y su fecha de validez.</span><span lang="en">Invoices with an NCF and its valid-until date.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Búsqueda de casos por placa, chasis, cliente o número de reclamación.</span><span lang="en">Case search by plate, chassis, customer or claim number.</span></li>
+            </ul>
+          </div>
+          <div class="fact-group">
+            <h3><span lang="es">Para la administración</span><span lang="en">For management</span></h3>
+            <ul class="check-list">
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Nómina a destajo por quincena, con adelantos y saldos pendientes.</span><span lang="en">Semi-monthly piece-rate payroll, with advances and balances due.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Registro de fallas de calidad por técnico.</span><span lang="en">A quality-defect log for each technician.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Inventario de materiales con aviso de reposición.</span><span lang="en">A supplies inventory with reorder alerts.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Reportes por mes y carga de trabajo de cada técnico.</span><span lang="en">Monthly reports and each technician's workload.</span></li>
+            </ul>
+          </div>
+          <div class="fact-group">
+            <h3><span lang="es">Acceso y tecnología</span><span lang="en">Access and technology</span></h3>
+            <ul class="check-list">
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Cuentas aprobadas por el administrador; contraseñas protegidas con bcrypt.</span><span lang="en">Accounts approved by the administrator; passwords hashed with bcrypt.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Cada inicio de sesión del personal lo autoriza el administrador, con aviso por correo.</span><span lang="en">The administrator allows each staff sign-in, alerted by email.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Interfaz en español y chino; en el celular, las listas pasan a tarjetas.</span><span lang="en">Spanish and Chinese interface; on phones, lists turn into cards.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">En Vercel, con base de datos PostgreSQL a través de Prisma.</span><span lang="en">Runs on Vercel, with a PostgreSQL database through Prisma.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stack">
+          <h3 class="stack-title"><span lang="es">Tecnologías</span><span lang="en">Technology</span></h3>
+          <ul class="chips">
+            <li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>zod</li>
+            <li>Prisma</li><li>PostgreSQL</li><li>Vercel</li><li>Resend</li>
+          </ul>
+        </div>
+        <p class="private-note"><span lang="es">Mis demás trabajos son privados y no se publican aquí.</span><span lang="en">The rest of my work is private, so it isn't published here.</span></p>
       </div>
     </section>
 
@@ -280,7 +400,7 @@
       <div class="container">
         <h2 id="experiencia-title" class="section-title"><span lang="es">Experiencia y formación</span><span lang="en">Experience and education</span></h2>
         <ol class="timeline">
-          <li class="entry">
+          <li class="entry no-print">
             <div class="entry-when">
               <span class="entry-date"><span lang="es">nov. 2026</span><span lang="en">Nov 2026</span></span>
               <span class="entry-kind"><span lang="es">Proyecto</span><span lang="en">Project</span></span>
@@ -289,6 +409,17 @@
               <h3>HTL vision <span class="entry-org"><span lang="es">· Catálogo web para un cliente</span><span lang="en">· Web catalog for a client</span></span></h3>
               <p><span lang="es">Desarrollé y puse en línea el catálogo de una tienda de equipos de seguridad.</span><span lang="en">Built and launched the catalog of a security equipment store.</span>
                 <a class="inline-link" href="#proyecto"><span lang="es">Ver el proyecto</span><span lang="en">See the project</span></a></p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="entry-when">
+              <span class="entry-date"><span lang="es">ago. 2026 – hoy</span><span lang="en">Aug 2026 – present</span></span>
+              <span class="entry-kind"><span lang="es">Proyecto</span><span lang="en">Project</span></span>
+            </div>
+            <div class="entry-what">
+              <h3><span lang="es">Sistema del taller</span><span lang="en">Shop system</span> <span class="entry-org">· Taller Nang Yang</span></h3>
+              <p><span lang="es">Desarrollé el sistema de cotizaciones, órdenes de trabajo y nómina del taller.</span><span lang="en">Built the shop's system for quotes, work orders and payroll.</span>
+                <a class="inline-link" href="#taller"><span lang="es">Ver el proyecto</span><span lang="en">See the project</span></a></p>
             </div>
           </li>
           <li class="entry">

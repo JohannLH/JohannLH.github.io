@@ -198,9 +198,12 @@
     placeIndicator();
   }
 
+  // A section with data-nav-for="id" lights up that id's link (the second project keeps "Proyectos" lit).
   const sections = navLinks
     .map((link) => document.querySelector(link.getAttribute("href")))
-    .filter(Boolean);
+    .concat(Array.from(document.querySelectorAll("[data-nav-for]")))
+    .filter(Boolean)
+    .sort((a, b) => (a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1));
 
   if ("IntersectionObserver" in window && sections.length) {
     const visible = new Map();
@@ -208,7 +211,7 @@
       (entries) => {
         entries.forEach((entry) => visible.set(entry.target.id, entry.isIntersecting));
         const current = sections.find((section) => visible.get(section.id));
-        setActive(current ? current.id : null);
+        setActive(current ? current.dataset.navFor || current.id : null);
       },
       { rootMargin: "-40% 0px -55% 0px" },
     );
