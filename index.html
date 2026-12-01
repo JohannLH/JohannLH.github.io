@@ -1,162 +1,439 @@
-<!DOCTYPE html>
-<html lang="es" data-bs-theme="light">
+<!doctype html>
+<html lang="es" data-lang="es" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ferretería Central - Inicio</title>
-    
-    <meta name="description" content="Tu aliado en proyectos de construcción y reparación. Ofrecemos herramientas, pinturas y asesoría experta en Santo Domingo.">
-    <meta name="keywords" content="ferretería, herramientas, pinturas, construcción, plomería, electricidad, Santo Domingo">
-    
-    <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/1157/1157109.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Johann Lee Hsu · Redes, soporte de TI y desarrollo web</title>
+  <meta name="description" content="Busco un puesto en redes: routing, switching y VLAN en Cisco Packet Tracer (temario CCNA). Estudiante de Sistemas en UNPHU, Santo Domingo; creé el catálogo web de HTL vision.">
+  <meta name="author" content="Johann Lee Hsu">
+  <link rel="canonical" href="https://johannlh.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Johann Lee Hsu">
+  <meta property="og:url" content="https://johannlh.github.io/">
+  <meta property="og:title" content="Johann Lee Hsu · Redes, soporte de TI y desarrollo web">
+  <meta property="og:description" content="Busco un puesto en redes: routing, switching y VLAN en Cisco Packet Tracer (temario CCNA). Estudiante de Sistemas en UNPHU, Santo Domingo; creé el catálogo web de HTL vision.">
+  <meta property="og:image" content="https://johannlh.github.io/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Johann Lee Hsu: redes, soporte de TI y desarrollo web. Santo Domingo, República Dominicana.">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/mona-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
 </head>
-<body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">
-                <img src="Logo.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
-                Ferretería Central
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item"><a class="nav-link" href="./Herramientas.html">Herramientas</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./Pinturas.html">Pinturas</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Noticias.html">Noticias</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./Contacto.html">Contacto</a></li>
-                    <li class="nav-item"><a class="nav-link" href="./Ubicación.html">Ubicación</a></li>
-                </ul>
-                <div class="form-check form-switch">
-                    <input class="form-check-input" type="checkbox" role="switch" id="themeSwitch">
-                    <label class="form-check-label" for="themeSwitch">
-                        <i class="bi bi-moon-stars-fill"></i>
-                        <i class="bi bi-sun-fill" style="display: none;"></i>
-                    </label>
-                </div>
-            </div>
-        </div>
-    </nav>
+<body id="top">
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><path d="m15.48 12.89 1.51 8.53a.5.5 0 0 1-.81.47l-3.58-2.69a1 1 0 0 0-1.2 0l-3.59 2.69a.5.5 0 0 1-.81-.47l1.51-8.53"/><circle cx="12" cy="8" r="6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  </svg>
 
-    <main>
-        <header class="hero-section text-center text-white py-5">
-            <div class="container">
-                <h1 class="display-4">Tu Aliado en Construcción y Proyectos de Hogar</h1>
-                <p class="lead">Todo lo que necesitas para construir, reparar y mejorar, en un solo lugar.</p>
-            </div>
-        </header>
+  <a class="skip-link" href="#contenido"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
 
-        <div class="container my-5">
-            <section id="categorias" class="text-center">
-    <h2 class="mb-4">Nuestros Productos Principales</h2>
-                <div class="row">
-                    <div class="col-md-6 mb-4">
-                        <div class="card h-100 changestyle">
-                            <img src="https://images.pexels.com/photos/175039/pexels-photo-175039.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top" alt="Herramientas">
-                            <div class="card-body">
-                                <h5 class="card-title">Herramientas</h5>
-                                <p class="card-text">Desde martillos y destornilladores hasta equipos eléctricos de alta potencia.</p>
-                                <a href="Herramientas.html" class="btn btn-primary">Ver Catálogo</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 mb-4">
-                        <div class="card h-100 changestyle">
-                            <img src="https://images.pexels.com/photos/189333/pexels-photo-189333.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top" alt="Pinturas">
-                            <div class="card-body">
-                                <h5 class="card-title">Pinturas y Accesorios</h5>
-                                <p class="card-text">Descubre nuestra amplia gama de colores y acabados para interiores y exteriores.</p>
-                                <a href="Pinturas.html" class="btn btn-primary">Ver Catálogo</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            
-            <section id="ofertas-carrusel" class="mt-5 pt-4 border-top">
-                <h2 class="text-center mb-4">Ofertas y Novedades</h2>
-                <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                    </div>
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <img src="./Oferta.png" class="d-block carousel-image" alt="Oferta herramientas eléctricas">
-
-                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
-                                <h5>20% de Descuento en Herramientas Eléctricas</h5>
-                                <p>Aprovecha este mes para renovar tu taladro, sierra o pulidora.</p>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <img src="./Nueva Línea de Pinturas Ecológicas.png" class="d-block carousel-image" alt="Nueva línea de pinturas">
-                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
-                                <h5>Nueva Línea de Pinturas Ecológicas</h5>
-                                <p>Colores vibrantes y amigables con el medio ambiente. ¡Pruébalas!</p>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <img src="./Soluciones Completas en Plomería.png" class="d-block carousel-image" alt="Todo para plomería">
-                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
-                                <h5>Soluciones Completas en Plomería</h5>
-                                <p>Tuberías, conexiones y todo lo que necesitas para tus proyectos de agua.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
-                </div>
-            </section>
-        </div>
-    </main>
-
-    <footer class="footer pt-4 pb-3">
-        <div class="container text-center">
-            <div class="mb-3">
-                <a href="https://web.facebook.com/johan.lee.18488169/" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
-                <a href="https://www.instagram.com/johan_3628/" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
-                <a href="https://wa.me/18496376868" target="_blank" class="social-icon"><i class="bi bi-whatsapp"></i></a>
-            </div>
-            <p>
-                &copy; 2025 Ferretería Central | Todos los derechos reservados <br>
-                <a href="#" class="text-white" data-bs-toggle="modal" data-bs-target="#privacyModal">Políticas de Privacidad</a>
-            </p>
-        </div>
-    </footer>
-
-    <div class="modal fade" id="privacyModal" tabindex="-1">
-        <div class="modal-dialog modal-dialog-scrollable">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title">Políticas de Privacidad</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <p>En Ferretería Central, nos comprometemos a proteger su privacidad.</p>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
-                </div>
-            </div>
-        </div>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">Johann Lee Hsu</a>
+      <nav class="site-nav" data-i18n-attrs="aria-label" aria-label="Secciones" data-es-aria-label="Secciones" data-en-aria-label="Sections">
+        <ul class="nav-list">
+          <li><a href="#proyecto" data-nav><span lang="es">Proyecto</span><span lang="en">Project</span></a></li>
+          <li><a href="#perfil" data-nav><span lang="es">Perfil</span><span lang="en">About</span></a></li>
+          <li><a href="#experiencia" data-nav><span lang="es">Experiencia</span><span lang="en">Experience</span></a></li>
+          <li><a href="#habilidades" data-nav><span lang="es">Habilidades</span><span lang="en">Skills</span></a></li>
+          <li><a href="#contacto" data-nav><span lang="es">Contacto</span><span lang="en">Contact</span></a></li>
+        </ul>
+        <span class="nav-indicator" aria-hidden="true" data-nav-indicator></span>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-attrs="aria-label" aria-label="Idioma" data-es-aria-label="Idioma" data-en-aria-label="Language">
+        <button type="button" data-set-lang="es" aria-pressed="true" lang="es-DO" title="Español">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" lang="en-US" title="English">EN</button>
+      </div>
     </div>
-    
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="app.js"></script>
+  </header>
+
+  <main id="contenido">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Johann Lee Hsu</h1>
+          <p class="hero-role">
+            <span lang="es">Redes, soporte de TI y desarrollo web</span>
+            <span lang="en">Networking, IT support and web development</span>
+          </p>
+          <p class="hero-intro" lang="es">Busco un puesto en redes: configuro routing, switching y VLAN por CLI (temario CCNA, en Cisco Packet Tracer). Estudio Ingeniería en Sistemas Computacionales en UNPHU, y construí y mantengo el catálogo de HTL vision: código, dominio, seguridad y respaldos.</p>
+          <p class="hero-intro" lang="en">I'm looking for a networking role: I configure routing, switching and VLANs from the CLI (CCNA syllabus, in Cisco Packet Tracer). I study Computer Systems Engineering at UNPHU, and I built, and keep running, the HTL vision catalog: code, domain, security and backups.</p>
+          <p class="availability">
+            <span class="dot" aria-hidden="true"></span>
+            <span lang="es">Disponible de inmediato · Santo Domingo, República Dominicana</span>
+            <span lang="en">Available now · Santo Domingo, Dominican Republic</span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contacto" data-mail>
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span lang="es">Escríbeme</span><span lang="en">Email me</span>
+            </a>
+            <a class="btn btn-secondary" href="#contacto" data-tel>
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+              <span data-tel-text><span lang="es">Llamar</span><span lang="en">Call</span></span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/JohannLH" rel="me noopener" target="_blank">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/img/johann-lee-hsu.jpg" width="321" height="321" fetchpriority="high"
+               alt="Retrato de Johann Lee Hsu" data-i18n-attrs="alt"
+               data-es-alt="Retrato de Johann Lee Hsu" data-en-alt="Portrait of Johann Lee Hsu">
+        </div>
+      </div>
+    </section>
+
+    <!-- Project -->
+    <section class="section project" id="proyecto" aria-labelledby="proyecto-title">
+      <div class="container">
+        <div class="project-head">
+          <div class="title-row">
+            <h2 id="proyecto-title" class="project-title">HTL vision</h2>
+            <span class="status"><span class="dot" aria-hidden="true"></span><span lang="es">En línea</span><span lang="en">Live</span></span>
+          </div>
+          <p class="project-lead" lang="es">Catálogo en línea para una tienda de equipos de seguridad en Santo Domingo.</p>
+          <p class="project-lead" lang="en">Online catalog for a security equipment store in Santo Domingo.</p>
+          <ul class="project-meta">
+            <li>
+              <a class="meta-link" href="https://htlvisionrd.com" target="_blank" rel="noopener">htlvisionrd.com<svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </li>
+            <li><span lang="es">En línea desde noviembre de 2026</span><span lang="en">Live since November 2026</span></li>
+            <li><span lang="es">Código privado: proyecto para un cliente</span><span lang="en">Private code: client project</span></li>
+          </ul>
+        </div>
+
+        <figure class="browser-figure">
+          <a class="browser" href="https://htlvisionrd.com" target="_blank" rel="noopener">
+          <span class="sr-only"><span lang="es">Abrir htlvisionrd.com en una pestaña nueva.</span><span lang="en">Open htlvisionrd.com in a new tab.</span></span>
+          <span class="browser-bar" aria-hidden="true">
+            <span class="browser-dots"><i></i><i></i><i></i></span>
+            <span class="browser-url"><svg class="icon icon-xs"><use href="#i-lock"/></svg>htlvisionrd.com</span>
+          </span>
+          <img src="assets/img/htl/desktop-home.webp" width="2160" height="1350" decoding="async"
+               alt="Página de inicio de htlvisionrd.com en una computadora: categorías de productos y foto de la tienda."
+               data-i18n-attrs="alt"
+               data-es-alt="Página de inicio de htlvisionrd.com en una computadora: categorías de productos y foto de la tienda."
+               data-en-alt="The htlvisionrd.com home page on a computer: product categories and a photo of the store.">
+          </a>
+        </figure>
+
+        <div class="project-body">
+          <div class="project-story">
+            <p lang="es">La tienda distribuye la marca DMTech: cámaras, control de acceso, motores de portón y cableado, al por mayor y al detalle. Su lista de productos estaba en PDF y Excel, y cada venta empieza con una conversación por WhatsApp.</p>
+            <p lang="en">The store distributes the DMTech brand: cameras, access control, gate motors and cabling, wholesale and retail. Its product list lived in PDF and Excel files, and every sale starts with a WhatsApp conversation.</p>
+            <p lang="es">Hice un catálogo pensado para el celular: el cliente encuentra el producto, arma una lista de consulta y la envía por WhatsApp con el mensaje ya escrito. Por decisión de la tienda no se muestran precios, y el equipo actualiza los productos por su cuenta desde un panel en chino y español.</p>
+            <p lang="en">I built a catalog designed for phones: customers find a product, build an inquiry list and send it over WhatsApp with the message already written. At the store's request no prices are shown, and the staff update products on their own from an admin panel in Chinese and Spanish.</p>
+          </div>
+
+          <div class="flow">
+            <h3 class="flow-title"><span lang="es">Así pide precio un cliente</span><span lang="en">How a customer asks for a price</span></h3>
+            <ol class="flow-steps">
+              <li class="flow-step">
+                <figure class="phone">
+                  <img src="assets/img/htl/m-categoria.webp" width="780" height="1688" loading="lazy" decoding="async"
+                       alt="Página de la categoría Control de acceso en un celular, con productos y botones Agregar."
+                       data-i18n-attrs="alt"
+                       data-es-alt="Página de la categoría Control de acceso en un celular, con productos y botones Agregar."
+                       data-en-alt="The Access control category page on a phone, with products and Add buttons.">
+                </figure>
+                <p class="step-name"><span class="step-num" aria-hidden="true">1</span><span lang="es">Explora por categoría</span><span lang="en">Browse by category</span></p>
+                <p class="step-note"><span lang="es">Cada producto con foto, marca y modelo.</span><span lang="en">Each product with photo, brand and model.</span></p>
+              </li>
+              <li class="flow-step">
+                <figure class="phone">
+                  <img src="assets/img/htl/m-producto.webp" width="780" height="1688" loading="lazy" decoding="async"
+                       alt="Página de una cerradura inteligente en un celular, con los botones Agregar a la consulta y Preguntar por WhatsApp."
+                       data-i18n-attrs="alt"
+                       data-es-alt="Página de una cerradura inteligente en un celular, con los botones Agregar a la consulta y Preguntar por WhatsApp."
+                       data-en-alt="A smart lock product page on a phone, with the Add to inquiry and Ask on WhatsApp buttons.">
+                </figure>
+                <p class="step-name"><span class="step-num" aria-hidden="true">2</span><span lang="es">Agrega a la consulta</span><span lang="en">Add to the inquiry</span></p>
+                <p class="step-note"><span lang="es">Sin precios: se confirman por WhatsApp.</span><span lang="en">No prices: they're confirmed on WhatsApp.</span></p>
+              </li>
+              <li class="flow-step">
+                <figure class="phone">
+                  <img src="assets/img/htl/m-consulta.webp" width="780" height="1688" loading="lazy" decoding="async"
+                       alt="Lista de consulta con tres productos y el botón Consultar por WhatsApp."
+                       data-i18n-attrs="alt"
+                       data-es-alt="Lista de consulta con tres productos y el botón Consultar por WhatsApp."
+                       data-en-alt="An inquiry list with three products and the Ask on WhatsApp button.">
+                </figure>
+                <p class="step-name"><span class="step-num" aria-hidden="true">3</span><span lang="es">Envía la lista por WhatsApp</span><span lang="en">Send the list on WhatsApp</span></p>
+                <p class="step-note"><span lang="es">El mensaje sale escrito, con cada producto.</span><span lang="en">The message is pre-written, item by item.</span></p>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="facts">
+          <div class="fact-group">
+            <h3><span lang="es">Para los clientes</span><span lang="en">For customers</span></h3>
+            <ul class="check-list">
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Catálogo por líneas de producto, diseñado primero para el celular.</span><span lang="en">A catalog organized by product line, designed phone-first.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Búsqueda por nombre, modelo o marca que ignora mayúsculas y acentos.</span><span lang="en">Search by name, model or brand that ignores case and accents.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Filtros por marca, agente y etiqueta (Nuevo, Oferta, Liquidación).</span><span lang="en">Filters by brand, agent and tag (Nuevo, Oferta, Liquidación).</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Lista de consulta de hasta 20 productos, enviada por WhatsApp.</span><span lang="en">An inquiry list of up to 20 products, sent through WhatsApp.</span></li>
+            </ul>
+          </div>
+          <div class="fact-group">
+            <h3><span lang="es">Para la tienda</span><span lang="en">For the store</span></h3>
+            <ul class="check-list">
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Panel de administración en chino y español.</span><span lang="en">An admin panel in Chinese and Spanish.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Productos, categorías, orden y etiquetas, sin ayuda técnica.</span><span lang="en">Products, categories, ordering and tags, with no technical help.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Fotos comprimidas en el navegador antes de subirlas.</span><span lang="en">Photos compressed in the browser before upload.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Carga masiva desde Excel, con vista previa.</span><span lang="en">Bulk import from Excel, with a preview.</span></li>
+            </ul>
+          </div>
+          <div class="fact-group">
+            <h3><span lang="es">Infraestructura y operación</span><span lang="en">Infrastructure and operations</span></h3>
+            <ul class="check-list">
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Cloudflare Workers, D1 (SQL) y R2, dentro del plan gratuito.</span><span lang="en">Cloudflare Workers, D1 (SQL) and R2, within the free plan.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Dominio propio; panel protegido con Cloudflare Access (código de un solo uso).</span><span lang="en">Custom domain; admin panel behind Cloudflare Access (one-time codes).</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Límite de solicitudes y cabeceras de seguridad.</span><span lang="en">Rate limiting and security headers.</span></li>
+              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Respaldos semanales y un simulacro de restauración antes del lanzamiento.</span><span lang="en">Weekly backups and a restore drill before launch.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stack">
+          <h3 class="stack-title"><span lang="es">Tecnologías</span><span lang="en">Technology</span></h3>
+          <ul class="chips">
+            <li>React</li><li>Vite</li><li>TypeScript</li><li>Tailwind CSS</li><li>Hono</li><li>zod</li>
+            <li>Cloudflare Workers</li><li>D1</li><li>R2</li><li>Cloudflare Access</li>
+          </ul>
+        </div>
+        <p class="private-note"><span lang="es">Mis otros trabajos son sistemas internos o privados, y no se publican aquí.</span><span lang="en">My other work is internal or private, so it isn't published here.</span></p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="perfil" aria-labelledby="perfil-title">
+      <div class="container">
+        <h2 id="perfil-title" class="section-title"><span lang="es">Perfil</span><span lang="en">About</span></h2>
+        <div class="about-grid">
+          <div class="prose">
+            <p lang="es">Las redes son el área donde quiero trabajar. Manejo los fundamentos de redes corporativas del temario CCNA: configuración de routers y switches por CLI, VLAN, redes LAN y WLAN, y diagnóstico de conectividad, todo practicado en Cisco Packet Tracer. También tengo formación en análisis de datos a nivel junior.</p>
+            <p lang="en">Networking is where I want to work. I know corporate networking fundamentals from the CCNA syllabus: router and switch configuration through the CLI, VLANs, LAN and WLAN, and connectivity troubleshooting, all practiced in Cisco Packet Tracer. I also have junior-level training in data analysis.</p>
+            <p lang="es">Entiendo la lógica relacional y escribo consultas SQL. Uso Python para scripting, Git y GitHub para el control de versiones, y VS Code como entorno de trabajo.</p>
+            <p lang="en">I understand relational logic and write SQL queries. I use Python for scripting, Git and GitHub for version control, and VS Code as my editor.</p>
+            <p lang="es">Aprendo rápido, trabajo con atención al detalle y me adapto a equipos multidisciplinarios.</p>
+            <p lang="en">I learn fast, pay attention to detail and adapt to multidisciplinary teams.</p>
+          </div>
+          <aside class="about-aside">
+            <div class="aside-block">
+              <h3><span lang="es">Lo que busco</span><span lang="en">What I'm looking for</span></h3>
+              <ul class="plain-list">
+                <li><span lang="es">Un puesto en redes: routing, switching y VLAN con Cisco.</span><span lang="en">A networking role: routing, switching and VLANs with Cisco.</span></li>
+                <li><span lang="es">También, un puesto como Analista de TI o en Soporte de Infraestructura.</span><span lang="en">Also a role as an IT Analyst or in Infrastructure Support.</span></li>
+                <li><span lang="es">Proyectos web para negocios, como catálogos en línea.</span><span lang="en">Web projects for businesses, such as online catalogs.</span></li>
+                <li><span lang="es">Disponibilidad inmediata y horario flexible.</span><span lang="en">Available immediately, with flexible hours.</span></li>
+              </ul>
+            </div>
+            <div class="aside-block">
+              <h3><span lang="es">Idiomas</span><span lang="en">Languages</span></h3>
+              <ul class="lang-list">
+                <li><span lang="es">Español</span><span lang="en">Spanish</span> <span class="lang-level"><span lang="es">nativo</span><span lang="en">native</span></span></li>
+                <li><span lang="es">Inglés</span><span lang="en">English</span> <span class="lang-level">B1</span></li>
+                <li><span lang="es">Chino tradicional</span><span lang="en">Traditional Chinese</span></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <h3 class="sub-title"><span lang="es">Cómo trabajo</span><span lang="en">How I work</span></h3>
+        <ul class="traits">
+          <li><strong><span lang="es">Trabajo en equipo</span><span lang="en">Teamwork</span></strong><span lang="es">Colaboración efectiva en entornos multidisciplinarios.</span><span lang="en">Effective collaboration in multidisciplinary settings.</span></li>
+          <li><strong><span lang="es">Adaptabilidad</span><span lang="en">Adaptability</span></strong><span lang="es">Aprendo rápido nuevas tecnologías y procesos.</span><span lang="en">I pick up new technologies and processes quickly.</span></li>
+          <li><strong><span lang="es">Gestión del tiempo</span><span lang="en">Time management</span></strong><span lang="es">Planificación y cumplimiento de objetivos.</span><span lang="en">Planning ahead and meeting goals.</span></li>
+          <li><strong><span lang="es">Liderazgo</span><span lang="en">Leadership</span></strong><span lang="es">Iniciativa y capacidad para guiar proyectos.</span><span lang="en">Initiative and the ability to lead projects.</span></li>
+          <li><strong><span lang="es">Integridad profesional</span><span lang="en">Professional integrity</span></strong><span lang="es">Ética de trabajo sólida y confidencialidad.</span><span lang="en">A solid work ethic and confidentiality.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experiencia" aria-labelledby="experiencia-title">
+      <div class="container">
+        <h2 id="experiencia-title" class="section-title"><span lang="es">Experiencia y formación</span><span lang="en">Experience and education</span></h2>
+        <ol class="timeline">
+          <li class="entry">
+            <div class="entry-when">
+              <span class="entry-date"><span lang="es">nov. 2026</span><span lang="en">Nov 2026</span></span>
+              <span class="entry-kind"><span lang="es">Proyecto</span><span lang="en">Project</span></span>
+            </div>
+            <div class="entry-what">
+              <h3>HTL vision <span class="entry-org"><span lang="es">· Catálogo web para un cliente</span><span lang="en">· Web catalog for a client</span></span></h3>
+              <p><span lang="es">Desarrollé y puse en línea el catálogo de una tienda de equipos de seguridad.</span><span lang="en">Built and launched the catalog of a security equipment store.</span>
+                <a class="inline-link" href="#proyecto"><span lang="es">Ver el proyecto</span><span lang="en">See the project</span></a></p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="entry-when">
+              <span class="entry-date"><span lang="es">dic. 2023 – hoy</span><span lang="en">Dec 2023 – present</span></span>
+              <span class="entry-kind"><span lang="es">Trabajo</span><span lang="en">Work</span></span>
+            </div>
+            <div class="entry-what">
+              <h3><span lang="es">Ayudante de gerente</span><span lang="en">Assistant to the manager</span> <span class="entry-org">· Taller Nang Yang</span></h3>
+              <p><span lang="es">Empresa familiar de reparación de vehículos. Apoyo a la gerencia en el día a día; aquí desarrollé mis habilidades de soporte técnico y de manejo de contratos con clientes.</span><span lang="en">A family-run vehicle repair shop. I support management day to day; here I built my technical support skills and handled contracts with clients.</span></p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="entry-when">
+              <span class="entry-date"><span lang="es">sept. 2023 – hoy</span><span lang="en">Sep 2023 – present</span></span>
+              <span class="entry-kind"><span lang="es">Estudios</span><span lang="en">Education</span></span>
+            </div>
+            <div class="entry-what">
+              <h3><span lang="es">Ingeniería en Sistemas Computacionales</span><span lang="en">Computer Systems Engineering</span></h3>
+              <p>Universidad Nacional Pedro Henríquez Ureña (UNPHU)</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="entry-when">
+              <span class="entry-date"><span lang="es">jun. 2023</span><span lang="en">Jun 2023</span></span>
+              <span class="entry-kind"><span lang="es">Estudios</span><span lang="en">Education</span></span>
+            </div>
+            <div class="entry-what">
+              <h3><span lang="es">Bachillerato</span><span lang="en">High school diploma</span></h3>
+              <p>Centro Educativo Los Prados (CELP) · <span lang="es">Graduado</span><span lang="en">Graduated</span></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="habilidades" aria-labelledby="habilidades-title">
+      <div class="container">
+        <h2 id="habilidades-title" class="section-title"><span lang="es">Habilidades</span><span lang="en">Skills</span></h2>
+        <div class="skills">
+          <div class="skill-row">
+            <h3><span lang="es">Redes e infraestructura</span><span lang="en">Networking and infrastructure</span></h3>
+            <ul class="chips">
+              <li><span lang="es">Fundamentos de redes (temario CCNA)</span><span lang="en">Networking fundamentals (CCNA syllabus)</span></li>
+              <li><span lang="es">Routing y switching por CLI</span><span lang="en">Routing and switching via CLI</span></li>
+              <li><span lang="es">Segmentación con VLAN</span><span lang="en">VLAN segmentation</span></li>
+              <li><span lang="es">Redes LAN y WLAN</span><span lang="en">LAN and WLAN</span></li>
+              <li><span lang="es">Diagnóstico de conectividad</span><span lang="en">Connectivity diagnostics</span></li>
+              <li>Cisco Packet Tracer</li>
+            </ul>
+          </div>
+          <div class="skill-row">
+            <h3><span lang="es">Soporte técnico y sistemas</span><span lang="en">Technical support and systems</span></h3>
+            <ul class="chips">
+              <li><span lang="es">Diagnóstico y resolución de problemas</span><span lang="en">Troubleshooting</span></li>
+              <li><span lang="es">Soporte a usuarios (nivel 1)</span><span lang="en">Level 1 user support</span></li>
+              <li><span lang="es">Administración de Windows</span><span lang="en">Windows administration</span></li>
+              <li><span lang="es">Instalación y configuración de software y hardware</span><span lang="en">Software and hardware setup</span></li>
+            </ul>
+          </div>
+          <div class="skill-row">
+            <h3><span lang="es">Bases de datos y análisis</span><span lang="en">Databases and analysis</span></h3>
+            <ul class="chips">
+              <li><span lang="es">Lógica relacional</span><span lang="en">Relational logic</span></li>
+              <li><span lang="es">Modelado de datos</span><span lang="en">Data modeling</span></li>
+              <li>SQL (SQL Server)</li>
+            </ul>
+          </div>
+          <div class="skill-row">
+            <h3><span lang="es">Scripting y herramientas</span><span lang="en">Scripting and tools</span></h3>
+            <ul class="chips">
+              <li><span lang="es">Python (intermedio)</span><span lang="en">Python (intermediate)</span></li>
+              <li><span lang="es">Git y GitHub</span><span lang="en">Git and GitHub</span></li>
+              <li>VS Code</li>
+              <li>Google Colab</li>
+            </ul>
+          </div>
+          <div class="skill-row">
+            <h3><span lang="es">Productividad</span><span lang="en">Productivity</span></h3>
+            <ul class="chips">
+              <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+              <li>Google Workspace</li>
+              <li>Obsidian</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub-title"><span lang="es">Certificaciones</span><span lang="en">Certifications</span></h3>
+        <ul class="certs">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span><span lang="es">Android nivel intermedio con Kotlin</span><span lang="en">Intermediate Android with Kotlin</span> <span class="cert-by">· Ariasti Devs</span></span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span><span lang="es">Curso de Desarrollo de Apps Móviles</span><span lang="en">Mobile App Development course</span></span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span>Development and Basic Concepts of Cloud Computing</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span>Digital Skills Mobile</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span>Flutter for Beginners</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span>Kotlin</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span>Search and AI</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contacto" aria-labelledby="contacto-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <h2 id="contacto-title" class="contact-title"><span lang="es">¿Hablamos?</span><span lang="en">Let's talk</span></h2>
+          <p lang="es">Busco un puesto en redes, o como Analista de TI o en Soporte de Infraestructura. También hago sitios web para negocios. Escríbeme o llámame.</p>
+          <p lang="en">I'm looking for a networking role, or an IT Analyst or Infrastructure Support position. I also build websites for businesses. Email or call me.</p>
+          <div class="contact-actions">
+            <a class="btn btn-on-dark" href="#contacto" data-mail>
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span lang="es">Escríbeme</span><span lang="en">Email me</span>
+            </a>
+            <button type="button" class="btn btn-on-dark-quiet" data-print>
+              <svg class="icon" aria-hidden="true"><use href="#i-printer"/></svg>
+              <span lang="es">Imprimir CV</span><span lang="en">Print CV</span>
+            </button>
+          </div>
+        </div>
+        <dl class="contact-list">
+          <div class="contact-row">
+            <dt><span lang="es">Correo</span><span lang="en">Email</span></dt>
+            <dd>
+              <a class="contact-value" href="#contacto" data-mail><span data-mail-text>johannlee2005 (arroba) gmail.com</span></a>
+              <button type="button" class="copy-btn" data-copy-mail data-i18n-attrs="aria-label" aria-label="Copiar correo" data-es-aria-label="Copiar correo" data-en-aria-label="Copy email">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-copy"/></svg>
+                <span class="copy-label" data-copy-label><span lang="es">Copiar</span><span lang="en">Copy</span></span>
+              </button>
+            </dd>
+          </div>
+          <div class="contact-row">
+            <dt><span lang="es">Teléfono</span><span lang="en">Phone</span></dt>
+            <dd><a class="contact-value" href="#contacto" data-tel><span data-tel-text><span lang="es">Activa JavaScript para verlo</span><span lang="en">Turn on JavaScript to see it</span></span></a></dd>
+          </div>
+          <div class="contact-row">
+            <dt>GitHub</dt>
+            <dd><a class="contact-value" href="https://github.com/JohannLH" target="_blank" rel="me noopener">github.com/JohannLH<svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></dd>
+          </div>
+          <div class="contact-row">
+            <dt><span lang="es">Ubicación</span><span lang="en">Location</span></dt>
+            <dd><span class="contact-value is-static"><span lang="es">Santo Domingo, República Dominicana</span><span lang="en">Santo Domingo, Dominican Republic</span></span></dd>
+          </div>
+        </dl>
+      </div>
+      <div class="container footer">
+        <p>© <span data-year>2026</span> Johann Lee Hsu</p>
+        <a class="to-top" href="#top"><span lang="es">Volver arriba</span><span lang="en">Back to top</span><svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+      </div>
+      <p class="sr-only" aria-live="polite" data-live></p>
+    </section>
+  </main>
 </body>
 </html>

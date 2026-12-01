@@ -1,0 +1,6 @@
+# Notas de diseño y herramientas locales: no se publican
+.impeccable/
+.claude/
+DESIGN.md
+PRODUCT.md
+*.webp.json
