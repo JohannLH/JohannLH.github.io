@@ -357,10 +357,13 @@ h1 {
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
-.hero-actions .btn-primary { grid-column: 1 / -1; }
+.hero-actions .btn-primary,
+.hero-actions [data-tel] { grid-column: 1 / -1; }
 
 @media (min-width: 560px) {
-  .hero-actions { display: flex; flex-wrap: wrap; }
+  .hero-actions { grid-template-columns: repeat(2, max-content); }
+  .hero-actions .btn-primary,
+  .hero-actions [data-tel] { grid-column: auto; }
 }
 
 @media (min-width: 1024px) {
@@ -1002,7 +1005,7 @@ a.contact-value:hover { color: var(--dark-accent); }
   .contact-grid { display: grid; grid-template-columns: 1fr; gap: 6pt; }
   .contact-title { font-size: 14pt; color: var(--ink); letter-spacing: 0; }
   .contact-copy p { color: var(--ink-2); margin-top: 4pt; max-width: none; font-size: 10pt; }
-  .contact-list { border: 0; display: grid; grid-template-columns: repeat(4, auto); gap: 4pt 16pt; justify-content: start; }
+  .contact-list { border: 0; display: flex; flex-wrap: wrap; gap: 4pt 16pt; }
   .contact-row { border: 0; padding: 0; display: block; }
   .contact-row dt { color: var(--ink-3); font-size: 8.5pt; }
   .contact-value, .contact-value.is-static { color: var(--ink) !important; font-size: 10pt; }
