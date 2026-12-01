@@ -237,8 +237,8 @@
             <h2 id="taller-title" class="project-title">Taller Nang Yang</h2>
             <span class="status"><span class="dot" aria-hidden="true"></span><span lang="es">En uso</span><span lang="en">In use</span></span>
           </div>
-          <p class="project-lead" lang="es">Sistema interno para el taller de desabolladura y pintura de mi familia.</p>
-          <p class="project-lead" lang="en">Internal system for my family's auto body and paint shop.</p>
+          <p class="project-lead" lang="es">Sistema web para gestionar un taller de desabolladura y pintura.</p>
+          <p class="project-lead" lang="en">A web system to run an auto body and paint shop.</p>
           <ul class="project-meta">
             <li><span lang="es">Uso interno: el sistema no es público</span><span lang="en">Internal use: the system isn't public</span></li>
             <li><span lang="es">Iniciado en agosto de 2026</span><span lang="en">Started in August 2026</span></li>
@@ -263,10 +263,8 @@
 
         <div class="project-body">
           <div class="project-story">
-            <p lang="es">El taller repara carros, muchos por reclamaciones de seguros. Las cotizaciones, el reparto del trabajo y el pago de los técnicos se llevaban en hojas de Excel y órdenes en papel, y encontrar un caso viejo tomaba tiempo.</p>
-            <p lang="en">The shop repairs cars, many of them insurance claims. Quotes, job assignments and technician pay lived in Excel sheets and paper work orders, and finding an old case took time.</p>
-            <p lang="es">Hice un sistema web, en español y chino, que sigue cada carro de principio a fin: la cotización con ITBIS, la orden de trabajo con su desabollador, pintor y brillador, la factura con NCF y el pago a destajo de cada técnico. Solo entra el personal que aprueba el administrador.</p>
-            <p lang="en">I built a web system, in Spanish and Chinese, that follows each car from start to finish: the quote with ITBIS, the work order with its body, paint and polish technicians, the invoice with an NCF, and each technician's piece-rate pay. Only staff the administrator approves can get in.</p>
+            <p lang="es">Un sistema en español y chino que sigue cada carro de principio a fin: cotización, orden de trabajo y factura.</p>
+            <p lang="en">A system in Spanish and Chinese that follows each car from start to finish: quote, work order and invoice.</p>
           </div>
 
           <div class="flow">
@@ -306,36 +304,6 @@
                 <p class="step-note"><span lang="es">De «En proceso» a «Completada», etapa por etapa.</span><span lang="en">From “En proceso” to “Completada”, stage by stage.</span></p>
               </li>
             </ol>
-          </div>
-        </div>
-
-        <div class="facts">
-          <div class="fact-group">
-            <h3><span lang="es">En el taller</span><span lang="en">In the shop</span></h3>
-            <ul class="check-list">
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Cotizaciones con ITBIS de 18 %, impresión y exportación a CSV.</span><span lang="en">Quotes with 18% ITBIS, printing and CSV export.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Órdenes de trabajo imprimibles, con seis etapas de avance.</span><span lang="en">Printable work orders with six progress stages.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Facturas con NCF y su fecha de validez.</span><span lang="en">Invoices with an NCF and its valid-until date.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Búsqueda de casos por placa, chasis, cliente o número de reclamación.</span><span lang="en">Case search by plate, chassis, customer or claim number.</span></li>
-            </ul>
-          </div>
-          <div class="fact-group">
-            <h3><span lang="es">Para la administración</span><span lang="en">For management</span></h3>
-            <ul class="check-list">
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Nómina a destajo por quincena, con adelantos y saldos pendientes.</span><span lang="en">Semi-monthly piece-rate payroll, with advances and balances due.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Registro de fallas de calidad por técnico.</span><span lang="en">A quality-defect log for each technician.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Inventario de materiales con aviso de reposición.</span><span lang="en">A supplies inventory with reorder alerts.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Reportes por mes y carga de trabajo de cada técnico.</span><span lang="en">Monthly reports and each technician's workload.</span></li>
-            </ul>
-          </div>
-          <div class="fact-group">
-            <h3><span lang="es">Acceso y tecnología</span><span lang="en">Access and technology</span></h3>
-            <ul class="check-list">
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Cuentas aprobadas por el administrador; contraseñas protegidas con bcrypt.</span><span lang="en">Accounts approved by the administrator; passwords hashed with bcrypt.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Cada inicio de sesión del personal lo autoriza el administrador, con aviso por correo.</span><span lang="en">The administrator allows each staff sign-in, alerted by email.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">Interfaz en español y chino; en el celular, las listas pasan a tarjetas.</span><span lang="en">Spanish and Chinese interface; on phones, lists turn into cards.</span></li>
-              <li><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"/></svg><span lang="es">En Vercel, con base de datos PostgreSQL a través de Prisma.</span><span lang="en">Runs on Vercel, with a PostgreSQL database through Prisma.</span></li>
-            </ul>
           </div>
         </div>
 
@@ -418,7 +386,7 @@
             </div>
             <div class="entry-what">
               <h3><span lang="es">Sistema del taller</span><span lang="en">Shop system</span> <span class="entry-org">· Taller Nang Yang</span></h3>
-              <p><span lang="es">Desarrollé el sistema de cotizaciones, órdenes de trabajo y nómina del taller.</span><span lang="en">Built the shop's system for quotes, work orders and payroll.</span>
+              <p><span lang="es">Desarrollé un sistema web para gestionar un taller.</span><span lang="en">Built a web system to run a repair shop.</span>
                 <a class="inline-link" href="#taller"><span lang="es">Ver el proyecto</span><span lang="en">See the project</span></a></p>
             </div>
           </li>
