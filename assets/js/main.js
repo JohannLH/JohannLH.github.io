@@ -35,11 +35,11 @@
     },
     taller: {
       es: {
-        title: "Taller Nang Yang · Johann Lee Hsu",
+        title: "Sistema para un taller · Johann Lee Hsu",
         description: "Sistema web para gestionar un taller de desabolladura y pintura. Proyecto de Johann Lee Hsu.",
       },
       en: {
-        title: "Taller Nang Yang · Johann Lee Hsu",
+        title: "Repair shop system · Johann Lee Hsu",
         description: "A web system to run an auto body and paint shop. A project by Johann Lee Hsu.",
       },
     },
