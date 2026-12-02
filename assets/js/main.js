@@ -13,12 +13,12 @@
       es: {
         title: "Proyectos · Johann Lee Hsu",
         description:
-          "Proyectos web de Johann Lee Hsu: el catálogo en línea de HTL vision y un sistema web para un taller de desabolladura y pintura.",
+          "Proyectos web de Johann Lee Hsu: el catálogo en línea de HTL vision, un sistema web para un taller y una tienda en línea de demostración.",
       },
       en: {
         title: "Projects · Johann Lee Hsu",
         description:
-          "Web projects by Johann Lee Hsu: the HTL vision online catalog and a web system for an auto body and paint shop.",
+          "Web projects by Johann Lee Hsu: the HTL vision online catalog, a web system for a repair shop and a demo online store.",
       },
     },
     htl: {
@@ -41,6 +41,18 @@
       en: {
         title: "Repair shop system · Johann Lee Hsu",
         description: "A web system to run an auto body and paint shop. A project by Johann Lee Hsu.",
+      },
+    },
+    ferreteria: {
+      es: {
+        title: "Ferretería Central · Johann Lee Hsu",
+        description:
+          "Tienda en línea de demostración para una ferretería ficticia de Santo Domingo, con su gestión. Proyecto de Johann Lee Hsu.",
+      },
+      en: {
+        title: "Ferretería Central · Johann Lee Hsu",
+        description:
+          "A demo online store for a fictional hardware store in Santo Domingo, with its back office. A project by Johann Lee Hsu.",
       },
     },
   };

@@ -504,6 +504,11 @@ h1 {
   .project-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
 }
 
+@media (min-width: 1024px) {
+  .project-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .card-title { font-size: 1.25rem; }
+}
+
 /* ---------- Projects page intro ---------- */
 
 .page-head { padding-block: clamp(32px, 6vw, 72px) clamp(56px, 7vw, 88px); }
